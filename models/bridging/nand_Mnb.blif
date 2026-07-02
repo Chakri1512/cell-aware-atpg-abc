@@ -1,0 +1,9 @@
+.model nand_Mnb
+.inputs A B
+.outputs Y
+.names A B Y
+00 1
+01 1
+10 1
+11 1
+.end

@@ -1,0 +1,7 @@
+.model nand_SA1_best
+.inputs A B
+.outputs Y
+.names A B Y
+-- 1
+.end
+

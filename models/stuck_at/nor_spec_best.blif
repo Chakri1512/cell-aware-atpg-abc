@@ -1,0 +1,7 @@
+.model nor_spec_best
+.inputs A B
+.outputs Y
+.names A B Y
+00 1
+.end
+

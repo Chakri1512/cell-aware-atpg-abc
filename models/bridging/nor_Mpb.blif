@@ -1,0 +1,5 @@
+.model nor_Mpb
+.inputs A B
+.outputs Y
+.names Y
+.end

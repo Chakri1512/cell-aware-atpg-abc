@@ -1,0 +1,16 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and temporary outputs
+*.log
+*.tmp
+*.bak
+results/*.out
+
+# Build/cache folders
+build/
+dist/
+__pycache__/

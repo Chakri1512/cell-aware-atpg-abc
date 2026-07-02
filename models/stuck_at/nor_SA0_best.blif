@@ -1,0 +1,8 @@
+.model nor_SA0_best
+.inputs A B
+.outputs Y
+.names dummy
+.names dummy Y
+1 0
+.end
+

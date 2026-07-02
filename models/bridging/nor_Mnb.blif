@@ -1,0 +1,7 @@
+.model nor_Mnb
+.inputs A B
+.outputs Y
+.names A B Y
+00 1
+01 1
+.end

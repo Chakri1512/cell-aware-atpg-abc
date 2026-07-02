@@ -1,0 +1,5 @@
+*.pdf binary
+*.png binary
+*.blif text eol=lf
+*.sh text eol=lf
+*.md text eol=lf

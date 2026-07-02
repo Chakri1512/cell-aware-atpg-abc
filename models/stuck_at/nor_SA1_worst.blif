@@ -1,0 +1,8 @@
+.model nor_SA1_worst
+.inputs A B
+.outputs Y
+.names A B Y
+00 1
+10 1
+.end
+

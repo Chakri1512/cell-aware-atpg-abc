@@ -1,6 +1,22 @@
-# Cell-Aware ATPG Using ABC
+# Cell-Aware ATPG for NAND/NOR Standard Cells
 
-A small research project that explores **cell-aware Automatic Test Pattern Generation (ATPG)** using the open-source **ABC logic synthesis and verification tool**. The project models internal stuck-at and gate-source bridging faults for 2-input NAND and NOR standard cells using BLIF files, then uses ABC combinational equivalence checking (`cec`) to identify detecting input vectors.
+An academic engineering project exploring **cell-aware Automatic Test Pattern Generation (ATPG)** using the open-source **ABC logic synthesis and verification tool**. The project models internal stuck-at and gate-source bridging faults for 2-input NAND and NOR standard cells using BLIF files, then uses ABC combinational equivalence checking (`cec`) to identify detecting input vectors.
+
+## Engineering results at a glance
+
+| Metric | Reported result |
+|---|---|
+| Standard cells | NAND2 and NOR2 |
+| Modeled cell-internal fault cases | 12 |
+| Detectable cases | 10/12 (83.3%) |
+| Gate-source bridging cases detected | 8/8 |
+| Stuck-at cases detected | 2/4 |
+
+The 83.3% figure is the detection rate for this specific set of Boolean fault models, not production defect coverage. Two stuck-at models are functionally equivalent to their reference models under the chosen assumptions.
+
+**Engineering methods:** fault-free/faulty BLIF modeling, combinational equivalence checking (CEC), counterexample-based test-vector extraction, and Bash batch execution on Linux.
+
+[Original course report](docs/Cell-Aware-ATPG-ABC-Report.pdf) · [Hand analysis](docs/Hand-Analysis.pdf) · [Expected results](results/expected_results.md)
 
 ## Project Overview
 
@@ -109,6 +125,8 @@ abc -c "cec models/bridging/nand_spec_bridging.blif models/bridging/nand_Mpa.bli
 ```
 
 If the two BLIF networks are not equivalent, ABC reports a counterexample. That counterexample is interpreted as the detecting ATPG vector for the modeled fault.
+
+The supplied Bash scripts batch the comparisons and display ABC output for inspection. They do not automatically calculate coverage or distinguish all execution failures from expected non-equivalence results.
 
 ## Method Summary
 
